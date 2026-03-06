@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>社内勉強会レポート投稿</title>
+  <style>
+    :root {
+      --bg: #fafafa;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --accent: #e11d48;
+      --line: #e5e7eb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      background: linear-gradient(160deg, #fdf2f8 0%, #eff6ff 60%, #f8fafc 100%);
+      color: var(--text);
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+    }
+
+    .post {
+      width: min(420px, 100%);
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 16px 30px rgba(15, 23, 42, 0.08);
+    }
+
+    .post-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .avatar {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: conic-gradient(from 180deg at 50% 50%, #f59e0b, #ef4444, #8b5cf6, #f59e0b);
+      padding: 2px;
+      flex-shrink: 0;
+    }
+
+    .avatar::before {
+      content: "";
+      display: block;
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: #fff;
+    }
+
+    .account strong {
+      display: block;
+      font-size: 14px;
+    }
+
+    .account span {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .hero {
+      aspect-ratio: 1/1;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(253, 224, 71, 0.35), transparent 35%),
+        radial-gradient(circle at 80% 15%, rgba(192, 132, 252, 0.35), transparent 35%),
+        radial-gradient(circle at 80% 80%, rgba(125, 211, 252, 0.35), transparent 30%),
+        #f8fafc;
+      display: grid;
+      place-items: center;
+      padding: 20px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero-card {
+      width: 100%;
+      max-width: 320px;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      background: #ffffffcc;
+      backdrop-filter: blur(4px);
+      padding: 20px;
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: #be123c;
+      background: #ffe4e6;
+      border: 1px solid #fecdd3;
+      border-radius: 999px;
+      padding: 4px 10px;
+      margin-bottom: 10px;
+    }
+
+    .hero-card h1 {
+      margin: 0;
+      font-size: 22px;
+      line-height: 1.4;
+    }
+
+    .hero-card p {
+      margin: 10px 0 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 16px;
+      font-size: 18px;
+    }
+
+    .caption {
+      padding: 0 16px 16px;
+      font-size: 14px;
+      line-height: 1.75;
+    }
+
+    .caption strong {
+      margin-right: 6px;
+    }
+
+    .hashtags {
+      color: #2563eb;
+      margin-top: 10px;
+      word-break: break-word;
+    }
+
+    .stats {
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <article class="post" aria-label="Instagram風の社内勉強会報告投稿">
+    <header class="post-header">
+      <div class="avatar" aria-hidden="true"></div>
+      <div class="account">
+        <strong>your_company_official</strong>
+        <span>Tokyo, Japan</span>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-card">
+        <span class="badge">Study Session Report</span>
+        <h1>社内勉強会を開催しました！</h1>
+        <p>テーマ：生成AI活用 / 参加者：35名 / 学びの共有と実践</p>
+      </div>
+    </section>
+
+    <div class="actions" aria-hidden="true">
+      <span>♡  💬  ↗</span>
+      <span>🔖</span>
+    </div>
+
+    <section class="caption">
+      <p><strong>your_company_official</strong>先日、社内勉強会を実施しました📚<br>
+      今回は「業務で活かせる生成AI活用」をテーマに、実例紹介とハンズオンを行いました。<br>
+      部署を超えたディスカッションも活発で、学びの多い時間となりました！</p>
+
+      <p>今後も定期的に勉強会を開催し、チーム全体のスキルアップにつなげていきます✨</p>
+
+      <p class="hashtags">#社内勉強会 #人材育成 #生成AI #ナレッジ共有 #学び続ける組織</p>
+      <p class="stats">いいね！ 128件 ・ コメント 14件</p>
+    </section>
+  </article>
+</body>
+</html>
